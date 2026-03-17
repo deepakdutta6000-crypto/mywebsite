@@ -1,0 +1,300 @@
+<html>
+<head>
+<title>My first website</title>
+
+<style>
+
+body{
+background-color:dodgerblue;
+text-align:center;
+margin:0;
+font-family:Arial, sans-serif;
+}
+
+cursor:url("cursor1.ani"), auto;
+}
+
+a:hover{
+cursor:url("hand.cur"), pointer;
+}
+
+button:hover{
+cursor:url("hand.cur"), pointer;
+}
+
+/* Container (keeps content centered like professional websites) */
+.container{
+width:90%;
+max-width:1000px;
+margin:auto;
+}
+
+/* Navbar */
+
+.navbar{
+background-color:black;
+padding:10px;
+}
+
+.navbar a{
+color:white;
+margin:15px;
+text-decoration:none;
+}
+
+.navbar a:hover{
+color:yellow;
+}
+
+/* Hero */
+
+.hero{
+padding:60px;
+color:white;
+}
+
+.hero img{
+display:block;
+margin:auto;
+border-radius:10px;
+}
+
+/* Button */
+
+.btn{
+background-color:green;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:5px;
+}
+
+.btn:hover{
+background-color:darkgreen;
+cursor:pointer;
+}
+
+/* About */
+
+.about{
+padding:40px;
+background:white;
+}
+
+.about p{
+max-width:600px;
+margin:auto;
+font-size:18px;
+line-height:1.6;
+}
+
+/* Skills */
+
+.skills{
+padding:40px;
+background:white;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:#f2f2f2;
+padding:20px;
+width:150px;
+border-radius:8px;
+transition:0.3s;
+}
+
+.card:hover{
+background:#e6e6e6;
+transform:scale(1.05);
+}
+
+/* Portfolio */
+
+.portfolio{
+padding:40px;
+background:#f5f5f5;
+}
+
+.projects{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.project{
+background:white;
+padding:20px;
+width:220px;
+border-radius:8px;
+transition:0.3s;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.project:hover{
+transform:scale(1.05);
+}
+
+.project button{
+margin-top:10px;
+padding:8px 15px;
+border:none;
+background:blue;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* Footer */
+
+.footer{
+background:black;
+color:white;
+padding:20px;
+margin-top:40px;
+}
+
+.footer a{
+color:lightblue;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<div class="navbar">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</div>
+
+
+<!-- Hero -->
+
+<div class="hero container">
+
+<h1>Welcome to my website</h1>
+
+<p style="font-size:20px;">
+I am learning web development and building my first website.
+</p>
+
+<img src="image/deepak.jpg" width="200" alt="My photo">
+
+<p>This is my first website project.</p>
+
+<button class="btn">Start learning</button>
+
+</div>
+
+
+<!-- About -->
+
+<div class="about">
+<div class="container">
+
+<h2>About Me</h2>
+
+<p>
+Hello! My name is Deepak. I am learning web development.
+I enjoy building websites using HTML, CSS, and JavaScript.
+This portfolio shows the projects I am creating while learning.
+</p>
+
+</div>
+</div>
+
+
+<!-- Skills -->
+
+<div class="skills">
+<div class="container">
+
+<h2>My Skills</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>HTML</h3>
+<p>I am learning HTML.</p>
+</div>
+
+<div class="card">
+<h3>CSS</h3>
+<p>I am learning CSS.</p>
+</div>
+
+<div class="card">
+<h3>JavaScript</h3>
+<p>I will learn JavaScript.</p>
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- Projects -->
+
+<div class="portfolio">
+<div class="container">
+
+<h2>My Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Landing Page</h3>
+<p>My first HTML website project.</p>
+<button>View</button>
+</div>
+
+<div class="project">
+<h3>Portfolio Site</h3>
+<p>Personal portfolio website.</p>
+<button>View</button>
+</div>
+
+<div class="project">
+<h3>Blog Website</h3>
+<p>A simple blog design.</p>
+<button>View</button>
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+<br><br>
+
+<a href="https://www.google.com">Visit Google</a>
+<br>
+<a href="https://www.google.com">Learn More</a>
+
+
+<!-- Footer -->
+
+<div class="footer">
+
+<p>© 2026 My First Website</p>
+<p>Made by Deepak</p>
+<a href="https://www.google.com">Contact</a>
+
+</div>
+
+</body>
+</html>
